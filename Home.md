@@ -1,4 +1,4 @@
-```
+```C
 static CURLcode easy_transfer(struct Curl_multi *multi)
 {
 while(!done && !mcode) {
