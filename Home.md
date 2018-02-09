@@ -35,3 +35,5 @@ while(!done && !mcode) {
     .......
 }
 ```
+
+it is in `curl_multi_wait()`,all multi handle state is `CURLM_STATE_TOOFAST`, the variable rc is equal to zero, waiting time.
